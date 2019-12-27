@@ -6,6 +6,8 @@
 `objc_msgSend (id 消息接受者 , sel)`  发送消息 
 
 `class_getInstanceSize([p class])` 获取对象开辟空间大小
+
+![](https://github.com/l1966540314/iOSUnderNotes/blob/master/1.png?raw=true)
 #### alloc、init到底做了什么
 `alloc`实例化对象
 
