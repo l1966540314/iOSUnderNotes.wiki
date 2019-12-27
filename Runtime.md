@@ -4,3 +4,4 @@
 
 ### 分析问题查找
 苹果API、[开源源码](https://opensource.apple.com/tarballs/)`https://opensource.apple.com/tarballs/`、文档`https://opensource.apple.com/`
+看汇编，Debug->Debug Workflow->Always Show Disassembly
