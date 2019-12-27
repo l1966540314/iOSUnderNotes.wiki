@@ -3,4 +3,4 @@
 #### alloc、init到底做了什么
 
 ### 分析问题查找
-苹果API、[开源源码](https://opensource.apple.com/tarballs/)https://opensource.apple.com/tarballs/
+苹果API、[开源源码](https://opensource.apple.com/tarballs/)https://opensource.apple.com/tarballs/、文档https://opensource.apple.com/
