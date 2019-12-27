@@ -5,7 +5,7 @@ objc_msgSend (id 消息接受者 , sel) ---  发送消息 --
 #### alloc、init到底做了什么
 `alloc`实例化对象
 
-`init`没做任何事情，主要用于用户自定义需求初始化
+`init`父类没做任何事情，主要用于用户自定义需求初始化参数，一种设计模式上的自由
 
 ### 分析问题查找
 苹果API、[开源源码](https://opensource.apple.com/tarballs/)`https://opensource.apple.com/tarballs/`、文档`https://opensource.apple.com/`
