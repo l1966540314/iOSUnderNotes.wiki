@@ -22,3 +22,5 @@ xcode 有运行优化设置
 苹果API、[开源源码](https://opensource.apple.com/tarballs/)`https://opensource.apple.com/tarballs/`、文档`https://opensource.apple.com/`
 
 看汇编，Debug->Debug Workflow->Always Show Disassembly
+
+![](https://github.com/l1966540314/iOSUnderNotes/blob/master/191227Preview.jpg?raw=true)
