@@ -1,12 +1,20 @@
 ### 什么是runtime
 运行时(中意)，C、c++、汇编实现的一套api(全称Application Programming Interface,即应用程序编程接口)，为OC(Objective C)提供运行时功能
 
-objc_msgSend (id 消息接受者 , sel) ---  发送消息 --
+`#import <objc/runtime.h>`
+
+`objc_msgSend (id 消息接受者 , sel)`  发送消息 
+
+`class_getInstanceSize([p class])` 获取对象开辟空间大小
 #### alloc、init到底做了什么
 `alloc`实例化对象
 
 `init`父类没做任何事情，主要用于用户自定义需求初始化参数，一种设计模式上的自由
 
+#### LLVM 优化
+LLVM是构架编译器(compiler)的框架系统，以C++编写而成，用于优化以任意程序语言编写的程序的编译时间(compile-time)、链接时间(link-time)、运行时间(run-time)以及空闲时间(idle-time)，对开发者保持开放，并兼容已有脚本。
+
+xcode 有运行优化设置
 ### 分析问题查找
 苹果API、[开源源码](https://opensource.apple.com/tarballs/)`https://opensource.apple.com/tarballs/`、文档`https://opensource.apple.com/`
 
