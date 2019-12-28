@@ -28,3 +28,9 @@ xcode 有运行优化设置
 ### 调试流程
 ![打开汇编调试](https://github.com/l1966540314/iOSUnderNotes/blob/master/191228%E6%89%93%E5%BC%80debug.png?raw=true)
 ![打开value显示](https://github.com/l1966540314/iOSUnderNotes/blob/master/191228%E6%98%BE%E7%A4%BAvalue%E4%BF%A1%E6%81%AF.png?raw=true)
+`register read`读取寄存器
+
+`register read r11`读取某个寄存器
+
+`po 0x000000010561b690`读地址
+
