@@ -24,3 +24,6 @@ xcode 有运行优化设置
 看汇编，Debug->Debug Workflow->Always Show Disassembly
 
 ![](https://github.com/l1966540314/iOSUnderNotes/blob/master/191227Preview.jpg?raw=true)
+
+### 调试流程
+![](https://github.com/l1966540314/iOSUnderNotes/blob/master/191228%E6%89%93%E5%BC%80debug.png?raw=true)
