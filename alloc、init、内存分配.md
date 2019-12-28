@@ -27,3 +27,4 @@ xcode 有运行优化设置
 
 ### 调试流程
 ![](https://github.com/l1966540314/iOSUnderNotes/blob/master/191228%E6%89%93%E5%BC%80debug.png?raw=true)
+![](https://github.com/l1966540314/iOSUnderNotes/blob/master/191228%E6%98%BE%E7%A4%BAvalue%E4%BF%A1%E6%81%AF.png?raw=true)
